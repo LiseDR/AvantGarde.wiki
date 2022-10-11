@@ -17,11 +17,11 @@ rajouter tous les api nécessaires pour tester tous les points
 
 Avoir une date de création d'une notes. (/memo) : get 
 
-Un user peut rajouter des évènements (titre, description, date évent, lieu, …). (/event): post 
+OK - Un user peut rajouter des évènements (titre, description, date évent, lieu, …). (/event): post 
 
-Un user peut voir les évent a venir. (/event/after): get 
+OK - Un user peut voir les évent a venir. (/event/after): get 
 
-Un user peut voir les évent passé. (/event/before): get 
+OK - Un user peut voir les évent passé. (/event/before): get 
 
 Un user peut participer à un event 
 
