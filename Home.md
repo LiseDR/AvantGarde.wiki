@@ -25,7 +25,7 @@ OK - Un user peut voir les évent passé. (/event/before): get
 
 OK - Un user peut participer à un event 
 
-Le créateur d'un event peut supprimer ou accepter des demandes de participation 
+OK - Le créateur d'un event peut supprimer ou accepter des demandes de participation 
 
 
 Rajoutez des notions d'ami (demande d'amis, acceptation ou refus, voir tous les amis, voir les amis de mes amis, …) 
