@@ -23,7 +23,7 @@ OK - Un user peut voir les évent a venir. (/event/after): get
 
 OK - Un user peut voir les évent passé. (/event/before): get 
 
-Un user peut participer à un event 
+OK Un user peut participer à un event 
 
 Le créateur d'un event peut supprimer ou accepter des demandes de participation 
 
