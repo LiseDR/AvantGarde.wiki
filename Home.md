@@ -4,7 +4,7 @@ Un user peut se connecter avec un login et un mot de passe. (/login): post Exemp
 
 Un user peut voir ses notes rapides (style memo). (/memo/user/{idUser}): get 
 
-Rajouter une api qui affiche tous les memos (MemoRest) 
+OK - Rajouter une api qui affiche tous les memos (MemoRest) 
 
 un user peut laisser une note a l'attention d'un autre utilisateur. (/memo): post 
 
@@ -23,7 +23,7 @@ OK - Un user peut voir les évent a venir. (/event/after): get
 
 OK - Un user peut voir les évent passé. (/event/before): get 
 
-OK Un user peut participer à un event 
+Un user peut participer à un event 
 
 Le créateur d'un event peut supprimer ou accepter des demandes de participation 
 
