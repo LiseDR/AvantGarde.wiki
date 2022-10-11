@@ -10,12 +10,12 @@ un user peut laisser une note a l'attention d'un autre utilisateur. (/memo): pos
 
 un user peut rajouter une notes publics (donc visible par tous). (/memo): post 
 
-rajouter la possibilité de supprimer un memo (/memo/{idMemo}) 
+OK - rajouter la possibilité de supprimer un memo (/memo/{idMemo}) 
 
 rajouter tous les api nécessaires pour tester tous les points 
 
 
-Avoir une date de création d'une notes. (/memo) : get 
+OK - Avoir une date de création d'une notes. (/memo) : get 
 
 OK - Un user peut rajouter des évènements (titre, description, date évent, lieu, …). (/event): post 
 
