@@ -13,3 +13,19 @@ un user peut rajouter une notes publics (donc visible par tous). (/memo): post
 rajouter la possibilité de supprimer un memo (/memo/{idMemo}) 
 
 rajouter tous les api nécessaires pour tester tous les points 
+-
+Avoir une date de création d'une notes. (/memo) : get 
+
+Un user peut rajouter des évènements (titre, description, date évent, lieu, …). (/event): post 
+
+Un user peut voir les évent a venir. (/event/after): get 
+
+Un user peut voir les évent passé. (/event/before): get 
+
+Un user peut participer à un event 
+
+Le créateur d'un event peut supprimer ou accepter des demandes de participation 
+-
+Rajoutez des notions d'ami (demande d'amis, acceptation ou refus, voir tous les amis, voir les amis de mes amis, …) 
+
+Rajouter la possibilité d'avoir les dates d'acceptation ou de refus ; date de demande aussi 
